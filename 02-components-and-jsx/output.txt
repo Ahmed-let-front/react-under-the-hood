@@ -1,0 +1,14 @@
+1 typeof Badge: function
+1 Badge.length, declared parameters: 1
+2 root type: header
+2 child type is the function: true
+2 child type name: Badge
+3 keys: $$typeof, type, key, ref, props
+3 typeof $$typeof: symbol
+3 $$typeof matches: true
+4 writing to frozen props: TypeError
+5 element tree:
+<header>
+  <h1>
+    Inbox
+  <Badge count={2} />

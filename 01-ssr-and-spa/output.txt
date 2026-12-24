@@ -1,0 +1,7 @@
+1 html from the server: <h1>Inbox</h1><p>2 unread</p>
+2 after hydration: <h1>Inbox</h1><p>2 unread</p> | handlers: 1
+3 first client render: 2
+4 state: 0 | screen: 2
+5 after patching one node: 0
+6 nodes reading unread: 3 | patched by hand: 1
+6 still stale: tab title, document title

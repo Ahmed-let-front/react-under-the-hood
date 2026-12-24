@@ -1,0 +1,7 @@
+1 same element: reuse
+2 className changed: update only: className
+3 type changed: new instance: type changed
+4 key changed: new instance: key changed
+5 with keys: b reused from index 1 | a reused from index 0
+6 without keys, index 0: update only: name
+6 index 0 now renders: Mona | with the state of: Ahmed
