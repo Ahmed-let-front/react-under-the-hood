@@ -459,6 +459,20 @@ And both lift `key` out of props, so a component never receives it:
 5 new key: a | props: {"id":1,"children":"one"}
 ```
 
+### Why the old call looks like that
+
+The variadic children were never a React rule. They are the **hyperscript** convention: `h(type, props, ...children)` was already the shape used by hyperscript libraries, and JSX was designed to compile down to that shape so it could sit on top of any of them.
+
+Which is why the compiler's target was configurable from the start. A comment at the top of the file, the **pragma**, told the compiler which function to emit:
+
+```js
+/** @jsx h */
+```
+
+Babel still documents it: the `pragma` option defaults to `React.createElement` and can be replaced with any qualified name or identifier, `Preact.h` and `h` being the common ones. Babel's own notes record that the older `@jsx React.DOM` pragma was deprecated as of React v0.12, which is a way of saying the pragma has been there since the early releases. JSX was never locked to React, and React was never the only thing a `.jsx` file could be compiled for.
+
+So the call shape is a convention that came from the ecosystem, not a design decision React made about its own API. And that is what made the automatic runtime possible in React 17: once the compiler emits its own import (`react/jsx-runtime`) instead of a call to a function you choose, the new functions are free to take a different shape, and they do, two arguments instead of a variadic list.
+
 ### What changed, and when
 
 The new transform shipped in **React 17**, in September 2020. React 17 was a release with almost no new features, built to make upgrades easier, and the JSX transform was the one thing it added.
@@ -513,7 +527,7 @@ note.props.className = 'other';
 // TypeError
 ```
 
-**Sources:** [react.dev - createElement](https://react.dev/reference/react/createElement), [React blog - Introducing the New JSX Transform](https://legacy.reactjs.org/blog/2020/09/22/introducing-the-new-jsx-transform.html), [react.dev - React 19](https://react.dev/blog/2024/12/05/react-19), [Legacy docs - Virtual DOM and Internals](https://legacy.reactjs.org/docs/faq-internals.html), [React source - ReactJSXElement.js](https://github.com/facebook/react/blob/main/packages/react/src/jsx/ReactJSXElement.js)
+**Sources:** [react.dev - createElement](https://react.dev/reference/react/createElement), [React blog - Introducing the New JSX Transform](https://legacy.reactjs.org/blog/2020/09/22/introducing-the-new-jsx-transform.html), [Babel - transform-react-jsx (the pragma option)](https://babeljs.io/docs/babel-plugin-transform-react-jsx), [hyperscript - h(type, props, ...children)](https://github.com/hyperhype/hyperscript), [react.dev - React 19](https://react.dev/blog/2024/12/05/react-19), [Legacy docs - Virtual DOM and Internals](https://legacy.reactjs.org/docs/faq-internals.html), [React source - ReactJSXElement.js](https://github.com/facebook/react/blob/main/packages/react/src/jsx/ReactJSXElement.js)
 
 ---
 
@@ -1396,6 +1410,11 @@ Every section ends with its own sources, and every demo folder carries the same 
 - [V8 - Stack trace API](https://v8.dev/docs/stack-trace-api)
 - [Node - --enable-source-maps](https://nodejs.org/api/cli.html#--enable-source-maps)
 - [TC39 - Source map format](https://tc39.es/ecma426/)
+
+### Tooling
+
+- [Babel - transform-react-jsx](https://babeljs.io/docs/babel-plugin-transform-react-jsx)
+- [hyperscript](https://github.com/hyperhype/hyperscript)
 
 ### Other frameworks
 
