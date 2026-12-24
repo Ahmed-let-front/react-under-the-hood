@@ -1,0 +1,13 @@
+1 during render 1, ref.current      : null
+2 render 2 returned the same box    : true
+3 during render 2, ref.current      : 42
+4 renders so far                    : 2
+5 wrote .current, renders           : 2
+6 nothing was queued                : true
+7 two setState calls, renders       : 4
+8 a ref write after them, renders   : 4
+9 two instances share one box       : false
+10 B reads the module variable      : A timer
+11 after B set it, A reads          : B timer
+12 during render, ref.current       : null
+13 after commit, ref.current        : <button>
