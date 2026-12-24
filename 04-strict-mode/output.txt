@@ -1,0 +1,6 @@
+1 pure output: item a | item a
+1 identical: true
+2 log after one development render: b,b
+3 calls in development: 2 | calls in production: 1
+4 subscribe calls: 2 | cleanup calls: 1
+4 still subscribed: true

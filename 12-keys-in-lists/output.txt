@@ -1,0 +1,7 @@
+1 without keys: Mona: false | Ahmed: true
+2 with keys: Mona: true | Ahmed: false
+3 before: 0:a, 1:b, 2:c
+3 after an insert: 0:x, 1:a, 2:b, 3:c
+4 items whose index changed: a, b, c
+5 position 0 held: a | position 0 now holds: x
+5 same type and position: true | same item: false
