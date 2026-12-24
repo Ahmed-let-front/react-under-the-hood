@@ -1,0 +1,4 @@
+1 parent hook count: 3 | values: ["ahmed",false,true]
+2 parent hook count: 2 | values: ["ahmed",true]
+2 child hook count: 1 | values: [false]
+3 same parent, different hook counts: 3 and 2

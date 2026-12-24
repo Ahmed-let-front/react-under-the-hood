@@ -1,0 +1,8 @@
+1 first hook: ahmed
+2 second hook: 18
+3 third hook: false
+4 fourth hook: null
+5 first render: ["ahmed",18,false]
+6 slots read on the second render: ["ahmed",18]
+6 seen should be false, got: 18
+6 error: Rendered fewer hooks than expected
