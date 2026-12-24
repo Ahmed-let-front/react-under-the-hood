@@ -1,0 +1,11 @@
+1 createElement gets 5 arguments for 3 children
+2 jsx gets 2 arguments for the same 3 children
+3 old props: {"children":["one","two"]}
+3 new props: {"children":["one","two"]}
+3 identical shape: true
+4 createElement single child: "one"
+4 jsx single child: "one"
+5 old key: a | props: {"id":1,"children":"one"}
+5 new key: a | props: {"id":1,"children":"one"}
+6 old transform emits: React.createElement('h1', null, 'Hello')
+6 new transform emits: import { jsx as _jsx } from 'react/jsx-runtime'; _jsx('h1', { children: 'Hello' })

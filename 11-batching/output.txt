@@ -1,0 +1,10 @@
+1 queued: 3
+1 after one render: 3 | renders: 1
+2 after three renders: 3 | renders: 3
+3 queue result: 12 | renders: 1
+4 last value wins: 7 | renders: 1
+5 queued values: [1,1,1] | renders before the drain: 0
+5 result: 1 | renders: 1
+6 result: 3 | renders: 1
+7 +1 then *2: 2
+8 *2 then +1: 1
