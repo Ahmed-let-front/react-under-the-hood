@@ -1,0 +1,6 @@
+1 error: Broken failed
+1 screen after the failed render: last good screen
+2 screen with a boundary: ErrorBoundary fallback
+3 screen with no boundary: ""
+4 event handler error: click failed
+4 boundary caught it: false

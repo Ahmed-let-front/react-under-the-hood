@@ -1,0 +1,9 @@
+1 App child: Header
+1 Header sibling: Main
+1 h1 return: Header
+2 slice 1: App > Header
+2 slice 2: h1 > nav
+2 slice 3: Main > p
+2 slice 4: p
+3 units visited: 7 | slices: 4
+3 call stack between slices: 0
