@@ -1,0 +1,8 @@
+1 child sees the same object: true
+1 parent object after a child wrote to it: someone else
+2 assigning to frozen props: TypeError
+3 before: {"total":2,"header":"header 2"} | after: {"total":3,"header":"header 3"}
+3 any component notified: false
+4 first call: 2 | second call: 2
+5 after reassigning the parameter: 2
+5 after mutating the object: 99
