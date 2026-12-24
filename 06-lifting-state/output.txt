@@ -1,0 +1,5 @@
+1 parent: 0 | child: 1 | agree: false
+2 one value, changed through the parent: 1
+3 value the child chose: -5 | parent rule was 0 or more: false
+4 value after the guarded callback: 0
+5 value the parent owns: 0 | child wrote it directly: false

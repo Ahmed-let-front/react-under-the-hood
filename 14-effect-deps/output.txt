@@ -1,0 +1,8 @@
+1 no array          : effect runs after every render
+2 empty array       : effect runs after the first render, then never
+3 [] then []        : effect skipped
+4 [1] then [1]      : effect skipped
+5 [1] then [2]      : effect runs
+6 same shape, new object: effect runs
+7 NaN then NaN      : effect skipped
+8 0 then -0         : effect runs
