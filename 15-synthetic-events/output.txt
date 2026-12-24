@@ -1,0 +1,4 @@
+1 elements in the tree: 4
+2 native listeners on the root: 2 (one per event type, not per element)
+3 a click on the span dispatches: button -> div -> root
+4 handlers that ran: 3 of 3 on the path
